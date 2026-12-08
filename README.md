@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/src/resources/images/banner.svg" width="850" height="450" alt="Thomashighbaugh" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-0-49b92e9e.svg" width="800" height="1414" alt="Profile dashboard" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-0-190ad417.svg" width="800" height="1506" alt="Profile dashboard" /></p>
 
 
 <p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-1-307b07d0.svg" width="800" height="1032" alt="Skill wall" /></p>
@@ -9,12 +9,12 @@
 <details>
 <summary>Links</summary>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-2-32337994.svg" width="219" height="48" alt="vice-2" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-2-ca539b43.svg" width="219" height="48" alt="vice-2" /></p>
 
 
 **Projects I'm following**
 
-<p align="center"><a href="https://github.com/HKUDS/CLI-Anything"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-bba02d6d.svg" width="251" height="38" alt="HKUDS/CLI-Anything" /></a>&nbsp;&nbsp;<a href="https://github.com/mindverse/Second-Me"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-e48b7b26.svg" width="280" height="38" alt="mindverse/Second-Me" /></a>&nbsp;&nbsp;<a href="https://github.com/justcallmekoko/ESP32Marauder"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-511e136d.svg" width="381" height="38" alt="justcallmekoko/ESP32Marauder" /></a>&nbsp;&nbsp;<a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-44bbb63f.svg" width="484" height="38" alt="DeadInternetStudios/100x-engineer-skill" /></a>&nbsp;&nbsp;<a href="https://github.com/noctalia-dev/umbriel"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-5f7c2f75.svg" width="265" height="38" alt="noctalia-dev/umbriel" /></a>&nbsp;&nbsp;<a href="https://github.com/cupcakearmy/autorestic"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-b77b60d7.svg" width="298" height="38" alt="cupcakearmy/autorestic" /></a></p>
+<p align="center"><a href="https://github.com/mindverse/Second-Me"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-e48b7b26.svg" width="280" height="38" alt="mindverse/Second-Me" /></a>&nbsp;&nbsp;<a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-44bbb63f.svg" width="484" height="38" alt="DeadInternetStudios/100x-engineer-skill" /></a>&nbsp;&nbsp;<a href="https://github.com/noctalia-dev/umbriel"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-5f7c2f75.svg" width="265" height="38" alt="noctalia-dev/umbriel" /></a>&nbsp;&nbsp;<a href="https://github.com/cupcakearmy/autorestic"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-b77b60d7.svg" width="298" height="38" alt="cupcakearmy/autorestic" /></a>&nbsp;&nbsp;<a href="https://github.com/anomalyco/browse"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-a8a5a1bd.svg" width="243" height="38" alt="anomalyco/browse" /></a>&nbsp;&nbsp;<a href="https://github.com/jrswab/axe"><img src="https://raw.githubusercontent.com/Thomashighbaugh/Thomashighbaugh/main/.github/assets/vice-component-3-c0817ba4.svg" width="155" height="38" alt="jrswab/axe" /></a></p>
 
 
 </details>
